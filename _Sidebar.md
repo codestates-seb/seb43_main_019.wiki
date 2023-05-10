@@ -1,7 +1,7 @@
-# 🔒 Rules
+# 🚪 아싸의 문단속
 ***
-## 팀 규칙
+### 🔒 Rules
 
-## Project Specification
+### Project Specification
 ***
 * Figma
