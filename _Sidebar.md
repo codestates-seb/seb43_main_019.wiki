@@ -10,6 +10,7 @@
 ***
 * [팀 노션 페이지](https://www.notion.so/codestates/325ae4151060486bb7825f8d6e3ce8e6)
 * [사용자 요구사항 정의서](https://www.notion.so/codestates/7d120daed866428abac82a6049b624a4)
+* [User Flow](https://www.figma.com/file/VaYaTypftow8vZ60wdHxii/%EC%9C%A0%EC%A0%80-%ED%94%8C%EB%A1%9C%EC%9A%B0?type=design&node-id=0-1&t=DsI1tigbEH8DaBs3-0)
 * [화면 정의서](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
 * [테이블 명세서 + ERD](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
 * [ERD](https://dbdiagram.io/d/644f58acdca9fb07c44bdb24)
