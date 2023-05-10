@@ -6,4 +6,4 @@
 
 ### Project Specification
 ***
-* Figma
+* [Figma](https://www.figma.com/file/Elpl2rWh89tG2mzQHPB0e4/MainProject?type=design&node-id=0-1&t=FllYf4eV13pChXuy-0)
