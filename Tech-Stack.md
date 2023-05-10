@@ -3,12 +3,13 @@
 
 # FE
 ***
-* React
-* Redux
-* redux-persist
-* JavaScript
-* @emotion/styled
-* axios
-* framer-motion
-* kakao-maps-sdk
-* react-hook-form
+* React: 18.2.0
+* Redux: 4.2.1
+* redux-persist: 6.0.0
+* @emotion/styled: 11.10.8
+* axios: 1.4.0
+* framer-motion: 10.12.8
+* react-hook-form: 7.43.9
+
+#BE
+***
