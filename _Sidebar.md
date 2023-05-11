@@ -13,5 +13,5 @@
 * [User Flow](https://www.figma.com/file/VaYaTypftow8vZ60wdHxii/%EC%9C%A0%EC%A0%80-%ED%94%8C%EB%A1%9C%EC%9A%B0?type=design&node-id=0-1&t=DsI1tigbEH8DaBs3-0)
 * [화면 정의서](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
 * [테이블 명세서 + ERD](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
-* [ERD](https://dbdiagram.io/d/644f58acdca9fb07c44bdb24)
+* [ERD](https://dbdiagram.io/d/645c479edca9fb07c4df5ddf)
 * [Figma](https://www.figma.com/file/Elpl2rWh89tG2mzQHPB0e4/MainProject?type=design&node-id=0-1&t=FllYf4eV13pChXuy-0)
