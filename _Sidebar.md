@@ -3,8 +3,8 @@
 ### 🔒 Rules
 ***
 * [팀 규칙](https://github.com/codestates-seb/seb43_main_019/wiki/%F0%9F%94%92-Rules)
-* [깃 컨벤션](https://www.notion.so/Git-Commit-Message-Convention-b490399a828741ecab829476efdae13d)
-* [코드 컨벤션](https://www.notion.so/e8b510bc8c5e4d158723406ef4d8fdaa?p=3a82eea7ecb4490488186325003fa3a1&pm=c)
+* [깃 컨벤션](https://github.com/codestates-seb/seb43_main_019/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
+* [코드 컨벤션](https://github.com/codestates-seb/seb43_main_019/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### Project Specification
 ***
