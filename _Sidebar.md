@@ -10,8 +10,8 @@
 ***
 * [팀 노션 페이지](https://www.notion.so/codestates/325ae4151060486bb7825f8d6e3ce8e6)
 * [사용자 요구사항 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
-* [User Flow](https://www.figma.com/file/VaYaTypftow8vZ60wdHxii/%EC%9C%A0%EC%A0%80-%ED%94%8C%EB%A1%9C%EC%9A%B0?type=design&node-id=0-1&t=DsI1tigbEH8DaBs3-0)
-* [화면 정의서](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
+* [User Flow](https://github.com/codestates-seb/seb43_main_019/wiki/User-Flow)
+* [화면 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%ED%99%94%EB%A9%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [테이블 명세서 + ERD](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
 * [ERD](https://dbdiagram.io/d/645c479edca9fb07c4df5ddf)
 * [Figma](https://www.figma.com/file/Elpl2rWh89tG2mzQHPB0e4/MainProject?type=design&node-id=0-1&t=FllYf4eV13pChXuy-0)
