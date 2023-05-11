@@ -1,0 +1,1 @@
+![User Flow](https://blog.kakaocdn.net/dn/di4Anq/btseP6d0qEk/PgSqqpvU8tbtL3vGcUJnX1/img.png)
