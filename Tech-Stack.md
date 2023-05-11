@@ -8,14 +8,6 @@
 | <div style="display: flex; align-items: flex-start;"><img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="75" height="75" /></div> |
 
 ## 라이브러리/프레임워크
-* React: 18.2.0
-* Redux: 4.2.1
-* redux-persist: 6.0.0
-* @emotion/react: 11.10.8
-* @emotion/styled: 11.10.8
-* axios: 1.4.0
-* framer-motion: 10.12.8
-* react-hook-form: 7.43.9
 
 | React | @emotion/react | @emotion/styled | Redux | redux-persist | Axios | framer-motion | react-hook-form |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
