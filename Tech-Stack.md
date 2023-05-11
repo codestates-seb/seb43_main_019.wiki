@@ -8,6 +8,7 @@
 * React: 18.2.0
 * Redux: 4.2.1
 * redux-persist: 6.0.0
+* @emotion/react: 11.10.8
 * @emotion/styled: 11.10.8
 * axios: 1.4.0
 * framer-motion: 10.12.8
