@@ -3,6 +3,9 @@
 
 # FE
 ***
+## 사용 언어
+* JavaScript
+
 * React: 18.2.0
 * Redux: 4.2.1
 * redux-persist: 6.0.0
