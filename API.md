@@ -14,8 +14,8 @@ Method : POST
     
     ```json
     {
-    	"email":"admin@email.com",
-    	"password":"Abcd1234@"
+        "email":"admin@email.com",
+        "password":"Abcd1234@"
     }
     ```
     
@@ -25,8 +25,8 @@ Method : POST
     
     ```json
     {
-    	"Authorization":"JWT TOKEN KEY",
-    	"Refresh":"JWT TOKEN KEY"
+        "Authorization":"JWT TOKEN KEY",
+        "Refresh":"JWT TOKEN KEY"
     }
     ```
     
