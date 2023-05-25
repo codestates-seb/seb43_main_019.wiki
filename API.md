@@ -166,10 +166,10 @@ Method : PATCH
         "memberShip": "BASIC",   //BASIC(기본등급), VIP(우수회원)
         "birthDate": "2000-01-01",
         "usageCount": 0,    //이용횟수
-    	"favoriteId": 1,
-    	"emailVerified": true,
-    	"sellerVerified": false,
-    	"businessRegistrationNumber": null
+        "favoriteId": 1,
+        "emailVerified": true,
+        "sellerVerified": false,
+        "businessRegistrationNumber": null
     }
     ```
     
