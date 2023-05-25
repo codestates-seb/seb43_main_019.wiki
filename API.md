@@ -153,7 +153,7 @@ Method : PATCH
     
     ```json
     {
-    	"memberId": 1,
+        "memberId": 1,
         "name": "김길동",
         "email": "example@gmail.com",
         "createdAt": "2023-05-10T00:44:34.031483",
