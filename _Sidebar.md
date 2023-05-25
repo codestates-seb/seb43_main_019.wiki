@@ -15,3 +15,4 @@
 * [테이블 명세서 + ERD](https://www.notion.so/codestates/ERD-7bd1ac649c4c4b288a64137339e5ee7a)
 * [ERD](https://dbdiagram.io/d/645c479edca9fb07c4df5ddf)
 * [Figma](https://www.figma.com/file/Elpl2rWh89tG2mzQHPB0e4/MainProject?type=design&node-id=0-1&t=FllYf4eV13pChXuy-0)
+* [API 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/API-명세서)
