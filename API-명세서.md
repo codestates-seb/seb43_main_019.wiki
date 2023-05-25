@@ -1198,3 +1198,42 @@ URL Path Parameters: `memberId` (long)
     ```json
     
     ```
+
+
+
+# 해당 날짜에 예약이 존재하는지 확인
+
+API 주소 : /api/reservations/existence
+
+Method : POST
+
+설명 : 해당 캠핑장이 예약날짜에 예약이 이미 존재하면 `existence` 값으로 `true` 를 응답함.
+
+만약 존재하지 않으면 `false` 를 응답함.
+
+- Body
+    
+    ```json
+    {
+          "productId": long,
+          "reservationDate": "yyyy-MM-dd"
+    }
+    ```
+    
+- Response Body
+    
+    Status : HTTP 200 OK
+    
+    ```json
+    {
+          "productId": long,
+          "reservationDate": "yyyy-MM-dd",
+          "existence": boolean
+    }
+    ```
+    
+- Redirection
+    
+    ```json
+    
+    ```
