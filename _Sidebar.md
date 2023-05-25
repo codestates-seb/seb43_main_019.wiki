@@ -13,6 +13,6 @@
 * [User Flow](https://github.com/codestates-seb/seb43_main_019/wiki/User-Flow)
 * [화면 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%ED%99%94%EB%A9%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [테이블 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/테이블-명세서)
-* [ERD](https://dbdiagram.io/d/645c479edca9fb07c4df5ddf)
+* [ERD](https://github.com/codestates-seb/seb43_main_019/wiki/ERD)
 * [Figma](https://www.figma.com/file/Elpl2rWh89tG2mzQHPB0e4/MainProject?type=design&node-id=0-1&t=FllYf4eV13pChXuy-0)
 * [API 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/API-명세서)
