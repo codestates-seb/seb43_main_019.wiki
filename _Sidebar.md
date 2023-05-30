@@ -7,6 +7,7 @@
 * [ERD](https://github.com/codestates-seb/seb43_main_019/wiki/ERD)
 * [Figma](https://www.figma.com/file/Elpl2rWh89tG2mzQHPB0e4/MainProject?type=design&node-id=0-1&t=FllYf4eV13pChXuy-0)
 * [API 명세서](https://github.com/codestates-seb/seb43_main_019/wiki/API-명세서)
+* [System Architecture](https://github.com/codestates-seb/seb43_main_019/wiki/System-Architecture)
 ***
 ### 🔒 Rules
 * [팀 노션 페이지](https://www.notion.so/codestates/325ae4151060486bb7825f8d6e3ce8e6)
