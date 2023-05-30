@@ -1,4 +1,4 @@
-# 📃 Wiki 목차 및 바로가기
+# Wiki 목차 및 바로가기
 ### 📄 Project Specification
 * [사용자 요구사항 정의서](https://github.com/codestates-seb/seb43_main_019/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [User Flow](https://github.com/codestates-seb/seb43_main_019/wiki/User-Flow)
